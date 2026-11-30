@@ -1,3 +1,9 @@
+# AI 종류: ChatGPT
+# AI 사용 목적: 인천공항 제1여객터미널 출국장 혼잡도 API 조회
+# 사용한 AI 프롬프트: 기존 공항 API를 우리 팀 Python 코드에 추가해서 다시 제공해 줘.
+# AI 요청자: 장태현
+# AI 사용 날짜: 2026-11-23
+
 import json
 import os
 from urllib.error import HTTPError, URLError
@@ -5,7 +11,8 @@ from urllib.parse import urlencode
 from urllib.request import urlopen
 
 API_URL = (
-    
+    "https://apis.data.go.kr/B551177/statusOfDepartureCongestion/"
+    "getDepartureCongestion"
 )
 
 
@@ -21,6 +28,7 @@ def fetch_t1_queues():
         "numOfRows": 50,
         "type": "json",
     })
+
     try:
         with urlopen(f"{API_URL}?{query}", timeout=8) as response:
             payload = json.load(response)
@@ -30,7 +38,7 @@ def fetch_t1_queues():
         ) from None
     except (URLError, TimeoutError):
         raise ValueError("공공데이터포털에 연결하지 못했습니다.") from None
-    except (ValueError, UnicodeError):
+    except ValueError:
         raise ValueError("JSON 응답을 받지 못했습니다. 인증키와 활용 승인을 확인하세요.") from None
 
     try:
@@ -38,6 +46,7 @@ def fetch_t1_queues():
         code = str(result["header"]["resultCode"])
         if code not in ("0", "00"):
             raise ValueError("공공데이터포털이 오류를 반환했습니다. 인증키와 활용 승인을 확인하세요.")
+
         items = result["body"].get("items") or []
         if isinstance(items, dict):
             items = items.get("item") or []

@@ -1,10 +1,9 @@
 # AI 종류: ChatGPT
-# AI 사용 목적: 9팀 항공편 맞춤 공항 안내 프로그램의 설계 및 구현
-# 사용한 AI 프롬프트: 이거 팀프로젝트 발표인데 8페이지에 나와있는 12주차 13주차 완성해야하는데 팀원을 역할 분담해서 각자 맡을 코드(파이썬으로만)를 주고 구현 까지 할 수 있는 코드를 짜주고 팀원(전재균,김기범,최민호,장태현)에게 각각 코드를 줘 그리고 우리 팀 깃허브의 커밋해서 통합하는 방법까지 알려줘
+# AI 사용 목적: 9팀 공항 안내 프로그램 실행 및 검색 기록 저장
+# 사용한 AI 프롬프트: 파일로 말고 그냥 파트별로 전체 코드로 보내줘
 # AI 요청자: 장태현
-# AI 사용 날짜: 2026-11-23
+# AI 사용 날짜: 2026-11-24
 
-"""장태현 담당 — 프로그램 실행, 모듈 통합, JSON 기록 저장."""
 from datetime import datetime
 import json
 from pathlib import Path
@@ -33,7 +32,6 @@ def save_search(flight, level, facilities, history_file=HISTORY_FILE):
         "facilities": facilities,
     })
 
-    # 기존 기록은 새 JSON을 모두 쓴 뒤에 교체한다.
     temporary_file = history_file.with_suffix(".tmp")
     with open(temporary_file, "w", encoding="utf-8") as file:
         json.dump(history, file, ensure_ascii=False, indent=2)
