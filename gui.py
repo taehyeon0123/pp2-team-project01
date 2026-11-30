@@ -13,8 +13,8 @@ from queue import Empty, Queue
 from threading import Thread
 import tkinter as tk
 from tkinter import messagebox
-
-from airport_api import fetch_t1_queues
+    
+from airport import fetch_t1_queues
 from flights import find_flight
 from recommendations import congestion_level, recommended_facilities
 
