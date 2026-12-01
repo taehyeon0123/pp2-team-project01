@@ -88,5 +88,31 @@
       "음료 · 면세구역 카페 (보안검색 후)",
       "식사 · 푸드코트 (보안검색 후)"
     ]
+  },
+  {
+    "searched_at": "2026-12-01T13:01:16",
+    "number": "KE123",
+    "airline": "대한항공",
+    "destination": "도쿄",
+    "terminal": "제2여객터미널",
+    "checkpoint": "동편 보안검색대",
+    "wait_time": 18,
+    "congestion": "혼잡",
+    "facilities": [
+      "문화 · 한국전통문화센터 (보안검색 후)",
+      "음료 · 면세구역 카페 (보안검색 후)",
+      "식사 · 푸드코트 (보안검색 후)"
+    ]
+  },
+  {
+    "searched_at": "2026-12-01T13:52:34",
+    "number": "7C201",
+    "airline": "제주항공",
+    "destination": "후쿠오카",
+    "terminal": "제1여객터미널",
+    "checkpoint": "동편 보안검색대",
+    "wait_time": 7,
+    "congestion": "원활",
+    "facilities": []
   }
 ]
