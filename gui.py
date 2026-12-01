@@ -55,7 +55,7 @@ class AirportGuideApp:
                 row=row, column=1, columnspan=2, sticky="w", padx=8)
             self.results[label] = value
 
-        tk.Label(frame, text="15분 이상 대기 시 주변 시설 추천 (시연용)").grid(
+        tk.Label(frame, text="15분 이상 대기 시 주변 시설 추천").grid(
             row=8, column=0, columnspan=3, sticky="w", pady=(8, 2))
         self.facility_list = tk.Listbox(frame, height=4)
         self.facility_list.grid(row=9, column=0, columnspan=3, sticky="nsew")
@@ -66,7 +66,7 @@ class AirportGuideApp:
         ).grid(row=10, column=0, columnspan=3, sticky="w", pady=(4, 0))
 
         self.live_button = tk.Button(
-            frame, text="T1 실시간 대기 인원 조회", command=self.load_live_queues)
+            frame, text="T2 실시간 대기 인원 조회", command=self.load_live_queues)
         self.live_button.grid(row=11, column=0, columnspan=3, sticky="w", pady=(10, 2))
         self.live_status = tk.StringVar(value="실시간 조회 버튼을 눌러 주세요.")
         tk.Label(frame, textvariable=self.live_status, wraplength=430,
@@ -74,7 +74,7 @@ class AirportGuideApp:
 
     def load_live_queues(self):
         self.live_button.config(state="disabled")
-        self.live_status.set("T1 실시간 대기 인원 조회 중…")
+        self.live_status.set("T2 실시간 대기 인원 조회 중…")
         results = Queue()
 
         def request():
@@ -118,7 +118,7 @@ class AirportGuideApp:
         self.results["항공사 · 목적지"].set(f"{flight.airline} · {flight.destination}")
         self.results["이용 터미널"].set(flight.terminal)
         self.results["보안검색대"].set(flight.checkpoint)
-        self.results["예상 대기시간"].set(f"{flight.wait_time}분 · {level} (시연용)")
+        self.results["예상 대기시간"].set(f"{flight.wait_time}분 · {level} ")
 
         if facilities:
             for number, facility in enumerate(facilities, start=1):

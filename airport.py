@@ -17,9 +17,9 @@ API_URL = (
 
 
 def fetch_t1_queues():
-    key = os.getenv("AIRPORT_API_KEY", "").strip()
+    key = "e1fdade520b4abfb0fff49af4b34cdb9b836212959376e804b5149b3639c4a20"
     if not key:
-        raise ValueError("AIRPORT_API_KEY 환경변수에 공공데이터포털 인증키를 설정하세요.")
+        raise ValueError("공공데이터포털 인증키를 설정하세요.")
 
     query = urlencode({
         "serviceKey": key,

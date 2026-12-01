@@ -13,5 +13,80 @@
       "음료 · 면세구역 카페 (보안검색 후)",
       "식사 · 푸드코트 (보안검색 후)"
     ]
+  },
+  {
+    "searched_at": "2026-12-01T11:57:18",
+    "number": "KE123",
+    "airline": "대한항공",
+    "destination": "도쿄",
+    "terminal": "제2여객터미널",
+    "checkpoint": "동편 보안검색대",
+    "wait_time": 18,
+    "congestion": "혼잡",
+    "facilities": [
+      "문화 · 한국전통문화센터 (보안검색 후)",
+      "음료 · 면세구역 카페 (보안검색 후)",
+      "식사 · 푸드코트 (보안검색 후)"
+    ]
+  },
+  {
+    "searched_at": "2026-12-01T11:58:21",
+    "number": "KE123",
+    "airline": "대한항공",
+    "destination": "도쿄",
+    "terminal": "제2여객터미널",
+    "checkpoint": "동편 보안검색대",
+    "wait_time": 18,
+    "congestion": "혼잡",
+    "facilities": [
+      "문화 · 한국전통문화센터 (보안검색 후)",
+      "음료 · 면세구역 카페 (보안검색 후)",
+      "식사 · 푸드코트 (보안검색 후)"
+    ]
+  },
+  {
+    "searched_at": "2026-12-01T12:01:51",
+    "number": "KE123",
+    "airline": "대한항공",
+    "destination": "도쿄",
+    "terminal": "제2여객터미널",
+    "checkpoint": "동편 보안검색대",
+    "wait_time": 18,
+    "congestion": "혼잡",
+    "facilities": [
+      "문화 · 한국전통문화센터 (보안검색 후)",
+      "음료 · 면세구역 카페 (보안검색 후)",
+      "식사 · 푸드코트 (보안검색 후)"
+    ]
+  },
+  {
+    "searched_at": "2026-12-01T12:09:39",
+    "number": "KE123",
+    "airline": "대한항공",
+    "destination": "도쿄",
+    "terminal": "제2여객터미널",
+    "checkpoint": "동편 보안검색대",
+    "wait_time": 18,
+    "congestion": "혼잡",
+    "facilities": [
+      "문화 · 한국전통문화센터 (보안검색 후)",
+      "음료 · 면세구역 카페 (보안검색 후)",
+      "식사 · 푸드코트 (보안검색 후)"
+    ]
+  },
+  {
+    "searched_at": "2026-12-01T12:14:12",
+    "number": "KE123",
+    "airline": "대한항공",
+    "destination": "도쿄",
+    "terminal": "제2여객터미널",
+    "checkpoint": "동편 보안검색대",
+    "wait_time": 18,
+    "congestion": "혼잡",
+    "facilities": [
+      "문화 · 한국전통문화센터 (보안검색 후)",
+      "음료 · 면세구역 카페 (보안검색 후)",
+      "식사 · 푸드코트 (보안검색 후)"
+    ]
   }
 ]
